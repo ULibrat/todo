@@ -7,7 +7,9 @@
 Достаточно открыть `index.html` в браузере.
 
 ---
-## Cсылки - [Google Disk]()
+## Cсылки - [Google Disk](https://www.figma.com/design/2Rh9lOxHxS3ROugdYd8sMn/todo?node-id=0-1&p=f&t=Quv6idZ0hrH9crMC-0)
+## Презентация
+
 ## ✨ Возможности
 
 - ✅ **Управление задачами**
